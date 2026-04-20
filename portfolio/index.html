@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pandiyarajan V | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Orbitron:wght@500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+/* BLACK BACKGROUND */
+
+body{
+background:black;
+color:white;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#111;
+border-bottom:1px solid red;
+}
+
+header h2{
+font-family:Orbitron;
+color:#ff2a2a;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+}
+
+nav a:hover{
+color:#ff2a2a;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:80px;
+padding:0 10%;
+}
+
+.photo-card{
+border:1px solid red;
+border-radius:20px;
+overflow:hidden;
+}
+
+.photo-card img{
+width:280px;
+}
+
+/* TEXT */
+
+.hero-text h1{
+font-size:52px;
+}
+
+.typing{
+color:#ff2a2a;
+margin-top:10px;
+font-size:22px;
+}
+
+.hero-text p{
+margin-top:20px;
+max-width:520px;
+line-height:1.7;
+}
+
+.hero-btn{
+margin-top:20px;
+}
+
+.hero-btn a{
+border:1px solid red;
+padding:12px 28px;
+border-radius:30px;
+text-decoration:none;
+color:white;
+}
+
+.hero-btn a:hover{
+background:red;
+}
+
+/* SECTIONS */
+
+section{
+padding:120px 10%;
+}
+
+.section-title{
+font-size:32px;
+margin-bottom:30px;
+color:#ff2a2a;
+}
+
+/* SKILLS */
+
+.skill{
+margin-bottom:20px;
+}
+
+.skill-name{
+display:flex;
+justify-content:space-between;
+}
+
+.skill-bar{
+height:10px;
+background:#222;
+border-radius:6px;
+overflow:hidden;
+margin-top:6px;
+}
+
+.skill-fill{
+height:100%;
+background:red;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:#111;
+padding:25px;
+border-radius:10px;
+border:1px solid red;
+}
+
+/* HIRE */
+
+.hire-box{
+background:#111;
+padding:30px;
+border-radius:10px;
+border:1px solid red;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:30px;
+background:#111;
+border-top:1px solid red;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h2>PANDI</h2>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#hire">Hire Me</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+
+<h1>Hello I'm Pandiyarajan V</h1>
+
+<div class="typing">
+Cyber Security Student | Developer
+</div>
+
+<p>
+Motivated Cyber Security and Cloud Computing student passionate about programming, cybersecurity and web development.
+</p>
+
+<div class="hero-btn">
+<a href="#hire">Hire Me</a>
+</div>
+
+</div>
+
+<div class="photo-card">
+<img src="your-photo.jpg">
+</div>
+
+</section>
+
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<p>
+I am currently pursuing B.Sc Cyber Security with Cloud Computing at Nagarathinam Angalammal Arts and Science College. I enjoy learning cybersecurity concepts, developing web applications, and improving my programming knowledge.
+</p>
+
+</section>
+
+
+<section id="skills">
+
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skill">
+<div class="skill-name">
+<span>Java</span>
+<span>80%</span>
+</div>
+<div class="skill-bar">
+<div class="skill-fill" style="width:80%"></div>
+</div>
+</div>
+
+<div class="skill">
+<div class="skill-name">
+<span>C Programming</span>
+<span>75%</span>
+</div>
+<div class="skill-bar">
+<div class="skill-fill" style="width:75%"></div>
+</div>
+</div>
+
+<div class="skill">
+<div class="skill-name">
+<span>HTML & CSS</span>
+<span>85%</span>
+</div>
+<div class="skill-bar">
+<div class="skill-fill" style="width:85%"></div>
+</div>
+</div>
+
+<div class="skill">
+<div class="skill-name">
+<span>Flutter</span>
+<span>65%</span>
+</div>
+<div class="skill-bar">
+<div class="skill-fill" style="width:65%"></div>
+</div>
+</div>
+
+</section>
+
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>Face Recognition Attendance System</h3>
+<p>Developed a system to record attendance using face recognition.</p>
+</div>
+
+<div class="project-card">
+<h3>Cyber Compliant Website</h3>
+<p>Built a basic cybersecurity compliant website using HTML.</p>
+</div>
+
+<div class="project-card">
+<h3>Mini AI Bot</h3>
+<p>Developed a simple AI chatbot for answering queries.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="hire">
+
+<h2 class="section-title">Hire Me</h2>
+
+<div class="hire-box">
+
+<p>
+I am currently looking for internship or entry-level opportunities in Cyber Security, Cloud Computing or Software Development.
+</p>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<p><b>Name:</b> Pandiyarajan V</p>
+<p><b>Phone:</b> 7639339003</p>
+<p><b>Email:</b> v.pandiyarajan15cc@gmail.com</p>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Pandiyarajan V</p>
+
+</footer>
+
+</body>
+</html>
